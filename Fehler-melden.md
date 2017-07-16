@@ -4,7 +4,7 @@ Um einen Fehler zu melden oder auch um Ideen für neue Erweiterungen bzw. der Au
 
 Unter den Issues befindet sich eine Liste mit bereits gemeldeten Fehlern bzw. Diskussionen für zusätzliche Funktionalitäten. Einen neuen Eintrag startet man durch einen Klick auf den grünen Button "New Issue":
 
-![new-issue](https://cloud.githubusercontent.com/assets/5199995/12380506/cf654152-bd74-11e5-90ce-f145e45e47a8.jpg) 
+[![new-issue](https://cloud.githubusercontent.com/assets/5199995/12380506/cf654152-bd74-11e5-90ce-f145e45e47a8.jpg)](https://github.com/tuub/theses-publisher-policies/issues/new)
 
 Dann kann ein kurzer Titel und eine Beschreibung ausgewählt werden, so dass der Sachverhalt möglichst klar und nachvollziehbar ist. Ein konkretes Beispiel kann dabei hilfreich sein. Es ist auch möglich Links, Bilder oder andere Elemente zu verwenden. Beispiel für einen Issue:
 
