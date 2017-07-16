@@ -1,6 +1,6 @@
 Um einen Fehler zu melden oder auch um Ideen für neue Erweiterungen bzw. der Ausbau der bisherigen Erweiterungen zu diskutieren, können jeweils [Issues](https://github.com/tuub/theses-publisher-policies/issues) in GitHub direkt gemacht werden:
 
-![github-issues](https://cloud.githubusercontent.com/assets/5199995/12380491/73092c2a-bd74-11e5-8abc-285e4e57100f.png)
+<a href="https://github.com/UB-Mannheim/zotkat/issues/1"><img src="https://github.com/tuub/theses-publisher-policies/blob/master/pics/create_issue.png"  width=50%  align="middle" /></a>
 
 Unter den Issues befindet sich eine Liste mit bereits gemeldeten Fehlern bzw. Diskussionen für zusätzliche Funktionalitäten. Einen neuen Eintrag startet man durch einen Klick auf den grünen Button "New Issue":
 
